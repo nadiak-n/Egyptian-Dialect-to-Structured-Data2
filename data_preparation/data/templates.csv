@@ -1,0 +1,541 @@
+﻿Domain,Intent,Split,Template
+Transportation,Booking,train,عايز أحجز {ticket} من {from} ل{direct} {date} {time} {pass}
+Transportation,Booking,train,احجزلي {ticket} من {from} لحد {to} {date}
+Transportation,Booking,train,محتاج حجز {bus} من {from} لغاية {to} {pass}
+Transportation,Booking,train,مسافر من {from} ل{direct} {date}، ظبطلي حجز {bus}
+Transportation,Booking,train,ممكن تحجزيلي {ticket} من {from} لحد {to} {time}؟
+Transportation,Booking,train,عايزة أسافر {date} من {from} ل{direct}، احجزيلي {ticket}
+Transportation,Booking,train,ثبتلي حجز {bus} {date} من {from} لحد {to} باسم {person}
+Transportation,Booking,train,عاوز تذاكر {bus} {pax} من {from} ل{direct}
+Transportation,Booking,train,احجز {flight} باسم {person} من {airport} لغاية {abroad}
+Transportation,Booking,train,ممكن حجز {bus} {date} {time} من {from}؟
+Transportation,Booking,train,لو فيه مكان احجزلي {ticket} {date} ل{direct}
+Transportation,Booking,train,خدلي {ticket} على أول رحلة من {from} لحد {to} {date}
+Transportation,Booking,validation,ناوي أسافر من {from} لحد {to} {date}، اعملي حجز {bus}
+Transportation,Booking,validation,في {bus} طالع {time} من {from}؟ احجزلي فيه {pass}
+Transportation,Booking,validation,عايزة أثبت حجز {flight} من {airport} لحد {abroad} باسم {person}
+Transportation,Booking,test,سجّلني على {bus} {date} من {from} لحد {to} {time}
+Transportation,Booking,test,هسافر من {from} ل{direct}، اقطعلي {ticket} {date}
+Transportation,Booking,test,ينفع تعمل حجز {pass} على {bus} من {from} لحد {to}؟
+Transportation,Order,train,اطلبلي {ride} من {pickup} لحد {drop}
+Transportation,Order,train,محتاجة {rides} تيجي تاخدني من {pickup} {time}
+Transportation,Order,train,ابعتولي {ride} {at} من {pickup} لغاية {drop}
+Transportation,Order,train,أنا في {pickup} ورايح {drop}، عاوز {ride}
+Transportation,Order,train,عايز أطلب {ride} {date} {time} من {pickup} لحد {drop}
+Transportation,Order,train,ممكن تبعتلي {rides} توصلني من {pickup} لحد {drop}؟
+Transportation,Order,train,هاتلي {ride} على {pickup} {time}
+Transportation,Order,train,لو سمحت عايزة {ride} من {pickup} لغاية {drop} {time}
+Transportation,Order,train,مستني في {pickup}، اطلبلي {rides} توديني {drop}
+Transportation,Order,train,عايزين {rides} تاخدنا من {pickup} وتودينا {drop} {date}
+Transportation,Order,train,خلّي {rides} تعدي عليا في {pickup} {time}
+Transportation,Order,train,ممكن أطلب {ride} {at} من {pickup} لحد {drop} باسم {person}؟
+Transportation,Order,validation,أنا نازل {time}، ابعتلي {ride} على {pickup}
+Transportation,Order,validation,فيه حد يوصلني من {pickup} لحد {drop}؟ اطلبلي {ride}
+Transportation,Order,validation,محتاجة مشوار من {pickup} لغاية {drop}، هاتلي {ride} {time}
+Transportation,Order,test,معايا شنط في {pickup} وعايز {rides} توصلني {drop}
+Transportation,Order,test,طلب {ride} باسم {person} من {pickup} لحد {drop} لو سمحت
+Transportation,Order,test,هطلع من {pickup} {time}، عايزكم تبعتوا {ride}
+Transportation,Inquiry,train,بكام {ticket} من {from} لحد {to}؟
+Transportation,Inquiry,train,فيه {bus} من {from} ل{direct} {date}؟
+Transportation,Inquiry,train,أول {bus} من {from} لحد {to} بيتحرك إمتى؟
+Transportation,Inquiry,train,عايزة أعرف تمن {ticket} ل{direct} من {from} {date}
+Transportation,Inquiry,train,لسه فيه أماكن في {bus} {time} اللي طالع من {from}؟
+Transportation,Inquiry,train,المشوار من {pickup} لحد {drop} هيكلف كام لو طلبت {ride}؟
+Transportation,Inquiry,train,ممكن أعرف مواعيد السفر من {from} لحد {to} {date}؟
+Transportation,Inquiry,train,هو حجز {ticket} من {from} ل{direct} متاح أونلاين؟
+Transportation,Inquiry,train,لو هحجز {bus} {pass} من {from} لحد {to} هدفع كام؟
+Transportation,Inquiry,train,فيه {ticket} بأقل من {fare} من {from} لحد {to}؟
+Transportation,Inquiry,train,مش عايز ألغي، بس عايز أتأكد إن حجز السفر رقم {ref} لسه ساري
+Transportation,Inquiry,train,ينفع أعدل حجز الرحلة رقم {ref} من غير رسوم؟
+Transportation,Inquiry,validation,آخر معاد للرجوع من {from} ل{direct} {date} الساعة كام؟
+Transportation,Inquiry,validation,تكلفة إلغاء {flight} من {airport} لحد {abroad} كام؟
+Transportation,Inquiry,validation,لو سافرت {date} من {from} لغاية {to} فيه {bus} {time}؟
+Transportation,Inquiry,test,الطريق من {pickup} لغاية {drop} بياخد قد إيه في {ride}؟
+Transportation,Inquiry,test,محتاج أعرف باقي كام كرسي في رحلة {from} ل{direct} {date}
+Transportation,Inquiry,test,لسه أقدر أشتري {ticket} من {from} لحد {to} في حدود {fare}؟
+Transportation,Cancellation,train,الغيلي حجز {ticket} من {from} ل{direct} {date}
+Transportation,Cancellation,train,مش مسافر خلاص، فك حجز {bus} من {from} لحد {to}
+Transportation,Cancellation,train,عايزة ألغي الرحلة رقم {ref}
+Transportation,Cancellation,train,كنت حاجز من {from} لحد {to} {date}، ممكن تلغي الحجز؟
+Transportation,Cancellation,train,مش هركب {bus} {time} من {from}، الغي حجزي
+Transportation,Cancellation,train,كنسل طلب {rides} اللي جاية تاخدني من {pickup} {time}
+Transportation,Cancellation,train,من فضلك رجعلي {ticket} من {from} لحد {to} ومش عايز بديل
+Transportation,Cancellation,train,مشوار {pickup} لغاية {drop} مش محتاجه خلاص، الغيه
+Transportation,Cancellation,train,عايز ألغي حجز السفر اللي باسم {person} {date}
+Transportation,Cancellation,train,احذف الحجز رقم {ref} بتاع {bus}
+Transportation,Cancellation,train,خلاص مش هنسافر {to}، كنسل حجز الرحلة بتاعة {date}
+Transportation,Cancellation,train,الغي طلب {ride} من {pickup} لحد {drop} باسم {person}
+Transportation,Cancellation,validation,حصل ظرف ومش هسافر، شيل اسمي من رحلة {from} لحد {to} {date}
+Transportation,Cancellation,validation,ممكن نلغي {ticket} بتاعة الرحلة اللي طالعة من {from} {time}؟
+Transportation,Cancellation,validation,مش محتاج التوصيلة من {pickup} لحد {drop}، كنسلها
+Transportation,Cancellation,test,بلاش سفر {date}، عايز أرجع {ticket} اللي من {from} لحد {to}
+Transportation,Cancellation,test,الحجز رقم {ref} بتاع السفر ده عايز ألغيه نهائي
+Transportation,Cancellation,test,مش عايزة أغير ميعاد {bus}، الغي حجز {person} خالص
+Transportation,Modification,train,غيرلي حجز {bus} من {from} لحد {to} وخليه {date}
+Transportation,Modification,train,مش عايز ألغي، عدّل معاد الرحلة رقم {ref} وخليه {time}
+Transportation,Modification,train,بدل ما أنزل في {old_to}، عايز أنزل في {to}
+Transportation,Modification,train,عايز أغير تاريخ {ticket} من {old_change_date} وأخليه {change_date}
+Transportation,Modification,train,خلي رحلة {from} لحد {to} {change} بدل {old_change}
+Transportation,Modification,train,هنغير عدد الركاب في حجز رقم {ref}، خليه {pass}
+Transportation,Modification,train,ممكن أنقل حجز {bus} بتاع {person} ليوم تاني؟ عايزه {date}
+Transportation,Modification,train,كنت طالب {rides} من {pickup}، خليها تيجي {time}
+Transportation,Modification,train,ظبطلي ميعاد السفر من {from} ل{direct}، هسافر {date} {time}
+Transportation,Modification,train,عاوز أبدل وجهة الحجز رقم {ref} وأروح {to}
+Transportation,Modification,train,عدل وقت التحرك من {pickup} لغاية {drop} وخليه {time}
+Transportation,Modification,train,الحجز اللي باسم {person} عايز أغيره لرحلة {date} من {from}
+Transportation,Modification,validation,ينفع نبدل ميعاد {bus} من {old_change} ونخليه {change}؟
+Transportation,Modification,validation,عايزة أغير المحطة اللي هنزل فيها في حجز رقم {ref}، هتبقى {to}
+Transportation,Modification,validation,مش هلحق الرحلة من {from} لحد {to}، انقلني على رحلة {future}
+Transportation,Modification,test,نفس حجز السفر رقم {ref} بس خليني أسافر {date} {time}
+Transportation,Modification,test,بدل رحلة {old_change_date}، سجلني في رحلة {change_date} من {from} لحد {to}
+Transportation,Modification,test,المشوار بتاع {pickup} لحد {drop} عايز أغير وقته، هطلع {time}
+Food,Booking,train,احجزلي {table} {people} في فرع {area} {date} {dinner}
+Food,Booking,train,ممكن تحجزلي {table} في {area} باسم {person}؟
+Food,Booking,train,إحنا جايين {date} {dinner}، عايزين {table} {multi}
+Food,Booking,train,عايز أعمل حجز {people} في مطعمكم في {area} {date}
+Food,Booking,train,ثبتلي حجز {table} باسم {person} {dinner}
+Food,Booking,train,عايزين ناكل عندكم {date}، احجزلنا {table} {people}
+Food,Booking,train,لو فيه مكان في فرع {area} احجزلي {table} {dinner}
+Food,Booking,train,محتاجة {table} {people} في {area} {date}، سجلها باسم {person}
+Food,Booking,train,خليلي {table} فاضية {dinner} في فرع {area}
+Food,Booking,train,عاوز أحجز عندكم في المطعم {date} {dinner} باسم {person}
+Food,Booking,train,ممكن حجز {table} {people} {date} باسم {person}؟
+Food,Booking,train,احجزيلي في فرع {area} {table} {people} على {dinner}
+Food,Booking,validation,جايين ناكل في {area} {date}، اعملنا حجز {multi}
+Food,Booking,validation,اكتب حجز المطعم باسم {person} وهنحتاج {table} {dinner}
+Food,Booking,validation,محتاجين نحجز {table} {date} في فرع {area} {multi}
+Food,Booking,test,لو فيه {table} متاحة {people} {dinner} في {area} أكّد الحجز
+Food,Booking,test,جاية فرع {area} مع صحابي {date}، شيللي {table}
+Food,Booking,test,هنوصل {dinner}، حط اسم {person} في حجوزات المطعم {multi}
+Food,Order,train,عايز أطلب {meal} {sauce} على {area}
+Food,Order,train,{one} {drink} {sugar} لو سمحت
+Food,Order,train,اطلبلي {food} من فرع {area}
+Food,Order,train,ممكن تبعتولي {qty} {countable} على البيت في {area}؟
+Food,Order,train,عايزة {drink} {sugar} والتوصيل في {area}
+Food,Order,train,هاتلي {meal} {sauce} من عندكم في {area}
+Food,Order,train,عاوز أوردر {food} باسم {person} هاستلمه من {area}
+Food,Order,train,محتاج {qty} {count_meal} {sauce}
+Food,Order,train,ابعتيلي {food} على نفس العنوان في {area} {dinner}
+Food,Order,train,اعمللي {drink} {sugar} وأنا جاي أخده من فرع {area}
+Food,Order,train,جهزولي {food} تيك أواي {dinner}
+Food,Order,train,طلب دليفري لو سمحت، {meal} {sauce} باسم {person}
+Food,Order,validation,أنا في {area} وعايز آخد {qty} {countable} سفري
+Food,Order,validation,لو سمحت وصللي {meal} {sauce} على {area} {dinner}
+Food,Order,validation,خلي الكافيه يبعت {drink} {sugar} باسم {person}
+Food,Order,test,اكتب عندك {qty} {count_meal} {sauce}، هعدي أستلم الطلب
+Food,Order,test,ينفع توصلولي {food} لحد عندي في {area}؟ اعمل الأوردر باسم {person}
+Food,Order,test,نفسي في {drink} {sugar}، ابعته على {area}
+Food,Inquiry,train,بكام {food} في فرع {area}؟
+Food,Inquiry,train,عندكم {meal} {sauce} في {area}؟
+Food,Inquiry,train,عايزة أسأل لو فيه {table} فاضية {date} {dinner}
+Food,Inquiry,train,بتوصلوا {food} لحد {area}؟
+Food,Inquiry,train,ممكن أعرف سعر {qty} {countable} مع التوصيل؟
+Food,Inquiry,train,لو طلبت {drink} {sugar} هيتعمل في قد إيه؟
+Food,Inquiry,train,فيه {meal} في حدود {budget} في فرع {area}؟
+Food,Inquiry,train,الطلب رقم {ref} طلع من المطعم ولا لسه؟
+Food,Inquiry,train,فرع {area} بيقدم {food} {dinner}؟
+Food,Inquiry,train,هو عندكم حجز {people} في فرع {area} {date}؟
+Food,Inquiry,train,عايز أعرف تكلفة توصيل {food} على {area}
+Food,Inquiry,train,أنا بس بستفسر، ينفع أضيف حاجة لأوردر الأكل رقم {ref}؟
+Food,Inquiry,validation,ينفع أجيب {drink} {sugar} بأقل من {local}؟
+Food,Inquiry,validation,تقدروا تقولولي لو {food} لسه موجود في {area}؟
+Food,Inquiry,validation,محتاج أعرف حجز {table} {people} {date} عليه عربون؟
+Food,Inquiry,test,فيه إمكانية أطلب {food} من فرع {area} بعد {dinner}؟
+Food,Inquiry,test,الأوردر رقم {ref} فاضله قد إيه ويوصل من المطعم؟
+Food,Inquiry,test,ينفع نلاقي مكان {people} في مطعم {area} {dinner} من غير حجز؟
+Food,Cancellation,train,الغي طلب {food} اللي رايح {area}
+Food,Cancellation,train,مش محتاج الأوردر رقم {ref} من المطعم خلاص، كنسله
+Food,Cancellation,train,عايزة ألغي حجز {table} في {area} {date}
+Food,Cancellation,train,بلاش تبعتوا طلب {drink} بتاع {person}، الغوا الطلب
+Food,Cancellation,train,احنا مش جايين المطعم {date}، شيل حجز {person}
+Food,Cancellation,train,الغيلي أوردر {meal} {sauce} لو لسه مطلعش
+Food,Cancellation,train,طلب {food} من فرع {area} عايز ألغيه
+Food,Cancellation,train,ممكن تلغي {table} اللي حجزتها {people} {dinner}؟
+Food,Cancellation,train,وقّف دليفري {food} على {area}، مش عايزه خلاص
+Food,Cancellation,train,كنسل حجز المطعم رقم {ref}
+Food,Cancellation,train,طلبت {qty} {countable} بالغلط، الغي الأوردر كله
+Food,Cancellation,train,معلش مش هقدر أجي فرع {area}، الغي حجز {table} باسم {person}
+Food,Cancellation,validation,كان ليا أوردر {food} باسم {person} وعاوز ألغيه
+Food,Cancellation,validation,مش هناكل عندكم، الغوا حجز {multi} في فرع {area} {date}
+Food,Cancellation,validation,متجهزش {meal} {sauce}، خلاص مش محتاج الطلب
+Food,Cancellation,test,مش هعدي آخد {drink} من {area}، كنسل الطلب
+Food,Cancellation,test,الحجز بتاع المطعم باسم {person} {dinner} عايزة أشيله
+Food,Cancellation,test,تراجعت عن طلب {food} اللي رقمه {ref}، ياريت تلغوه
+Food,Modification,train,عدّل طلب {meal} وخليه {sauce}
+Food,Modification,train,عايزة أغير عدد الأفراد في حجز المطعم رقم {ref}، خليه {people}
+Food,Modification,train,خلي طلب {drink} بتاع {person} {sugar}
+Food,Modification,train,ممكن أغير عنوان توصيل {food} من {old_area} وأخليه في {area}؟
+Food,Modification,train,غير الكمية من {old_qty} {countable} وخليها {qty}
+Food,Modification,train,خلّي حجز {table} {dinner} بدل {old_dinner}
+Food,Modification,train,عايز أبدل فرع استلام {food}، هستلمه من {area}
+Food,Modification,train,زود على أوردر المطعم رقم {ref} {one} {drink} {sugar}
+Food,Modification,train,محتاج أعدل معاد توصيل {food} في {area} وخليه {dinner}
+Food,Modification,train,شيل {food} من الأوردر رقم {ref} وسيب الباقي
+Food,Modification,train,عددنا اتغير، عدّل حجز {table} بتاع {person} وخليه {people}
+Food,Modification,train,متلغيش الطلب، غيّر بس معاد وصول {meal} وخليه {dinner}
+Food,Modification,validation,خلي {drink} {sugar} في الطلب رقم {ref} بدل ما تلغيه
+Food,Modification,validation,كنت حاجز في المطعم {old_change_date}، انقل الحجز بتاعي وخليه {change_date}
+Food,Modification,validation,عايزة أضيف {food} للأوردر اللي طالع على {area}
+Food,Modification,test,في تعديل على طلب {person}، عايز {meal} {sauce}
+Food,Modification,test,بدل ما توصّلوا {food} على {old_area} ابعتوه على {area}
+Food,Modification,test,مش هنلحق نيجي {old_dinner}، ظبط حجز المطعم على {dinner}
+Shopping,Booking,train,احجزلي {wear} مقاس {size} من فرع {area}
+Shopping,Booking,train,عايز أحجز {item} من {area} وأستلمه {date}
+Shopping,Booking,train,ممكن تشيلي {shoe} مقاس {foot} لحد ما أعدي {date}؟
+Shopping,Booking,train,عاوز حجز {wear} لون {color} مقاس {size} باسم {person}
+Shopping,Booking,train,محتاجة تحجزولي {item} باسم {person} في فرع {area}
+Shopping,Booking,train,سيبلي {item} على جنب في فرع {area} لحد {date}
+Shopping,Booking,train,هعدي {date} {visit}، احجزلي {shoe} مقاس {foot}
+Shopping,Booking,train,لو متاح احجزلي {colour_item} لون {color} من {area}
+Shopping,Booking,train,ممكن حجز {wear} مقاس {size} للاستلام {date}؟
+Shopping,Booking,train,عايز أثبت حجز {item} في فرع {area} باسم {person}
+Shopping,Booking,train,احجزيلي {wear} مقاس {size}، محتاج {units}
+Shopping,Booking,train,حطلي {shoe} مقاس {foot} على اسمي في {area} لحد {date}
+Shopping,Booking,validation,عايزة أحجز {item} باسم {person} عشان أضمن إنه ميفوتنيش
+Shopping,Booking,validation,استلام من فرع {area} {date}، شيلولي {wear} مقاس {size}
+Shopping,Booking,validation,ثبّت حجز {wear} مقاس {size} باسم {person}، الكمية {units}
+Shopping,Booking,test,شيلولي {item} على جنب في {area} باسم {person}
+Shopping,Booking,test,هشتري {wear} لما آجي {date}، اعملي حجز مقاس {size}
+Shopping,Booking,test,ينفع تحجزوا {shoe} مقاس {foot} باسم {person} للاستلام {date}؟
+Shopping,Order,train,عايز أشتري {wear} مقاس {size} لون {color}
+Shopping,Order,train,ابعتلي {item} على البيت في {area}
+Shopping,Order,train,اطلبلي {shoe} مقاس {foot} لون {color}
+Shopping,Order,train,محتاجة {wear} مقاس {size}، ابعتلي {units} على {area}
+Shopping,Order,train,عايزة أطلب {item} من فرع {area} باسم {person}
+Shopping,Order,train,لو سمحت عايز أوردر {low} في حدود {cost} والتوصيل في {area}
+Shopping,Order,train,عاوز أشتري {shoe} مقاس {foot} من فرع {area}
+Shopping,Order,train,نزلي أوردر {wear} لون {color} والتوصيل {date}
+Shopping,Order,train,اعمل طلب {item} والتسليم في {area} {date}
+Shopping,Order,train,ممكن تبعتولي {wear} مقاس {size} على عنواني في {area}؟
+Shopping,Order,train,هاخد {colour_item} لون {color}، سجّل الطلب باسم {person}
+Shopping,Order,train,عايز أطلب أونلاين {shoe} مقاس {foot} والتوصيل في {area}
+Shopping,Order,validation,أنا من {area} وعاوز أشتري {item}، ابعتهولي {date}
+Shopping,Order,validation,وصلولي {shoe} مقاس {foot} على {area} باسم {person}
+Shopping,Order,validation,اختياري {wear} مقاس {size} لون {color}، أكّد الطلب
+Shopping,Order,test,كمّل طلب {wear} مقاس {size}، هاخد {units}
+Shopping,Order,test,ممكن تعملولي أوردر {item} يوصل {area} {date}؟
+Shopping,Order,test,هشتري {shoe} مقاس {foot}، حط الطلب باسم {person}
+Shopping,Inquiry,train,عندك {wear} مقاس {size} في فرع {area}؟
+Shopping,Inquiry,train,بكام {item} عندكم في {area}؟
+Shopping,Inquiry,train,ممكن أعرف فيه {shoe} مقاس {foot} لون {color}؟
+Shopping,Inquiry,train,عايز أشوف لو عندكم {plain} في حدود {cost}
+Shopping,Inquiry,train,فرع {area} فيه {item} ولا خلص؟
+Shopping,Inquiry,train,فيه خصم على {shoe} مقاس {foot} في {area}؟
+Shopping,Inquiry,train,هو {item} ليه ضمان لو اشتريته من فرع {area}؟
+Shopping,Inquiry,train,لو طلبت {item} هيوصل {area} إمتى؟
+Shopping,Inquiry,train,عايزة أعرف سياسة استبدال {wear} بعد الشراء من {area}
+Shopping,Inquiry,train,مقاس {size} من {wear} متوفر لون {color}؟
+Shopping,Inquiry,train,طلب الشراء رقم {ref} اتشحن ولا لسه؟
+Shopping,Inquiry,train,بتبيعوا {item} بالتقسيط في فرع {area}؟
+Shopping,Inquiry,validation,عايزة {wear} لون {color}، فيه مقاس {size} منه؟
+Shopping,Inquiry,validation,معايا {cost}، أقدر أشتري {plain} من فرع {area}؟
+Shopping,Inquiry,validation,فيه إمكانية أشوف {shoe} مقاس {foot} قبل ما أدفع؟
+Shopping,Inquiry,test,استفسار صغير، أقدر أرجع {item} في فرع {area}؟
+Shopping,Inquiry,test,إيه الألوان اللي عندكم من {wear} مقاس {size}؟
+Shopping,Inquiry,test,حد يقدر يقولي لو لسه فيه {shoe} في حدود {cost}؟
+Shopping,Cancellation,train,الغي أوردر {item} اللي رايح {area}
+Shopping,Cancellation,train,معلش مش هشتري {wear} مقاس {size}، فك الحجز
+Shopping,Cancellation,train,ممكن تلغي طلب الشراء رقم {ref}؟
+Shopping,Cancellation,train,حجز {shoe} مقاس {foot} في فرع {area} عايز ألغيه
+Shopping,Cancellation,train,مش محتاجة {item} {at}، كنسل الطلب باسم {person}
+Shopping,Cancellation,train,كنسل حجز {wear} لون {color} مقاس {size}
+Shopping,Cancellation,train,متشحنوش {item} على {area}، الغوا الأوردر
+Shopping,Cancellation,train,عايزة ألغي طلب {shoe} مقاس {foot} اللي عملته {past}
+Shopping,Cancellation,train,امسح طلب {wear} اللي باسمي من فرع {area}
+Shopping,Cancellation,train,الغوا حجز {item} اللي كنت هستلمه {date} من {area}
+Shopping,Cancellation,train,بلاش {shoe} مقاس {foot}، مش هاخده خلاص
+Shopping,Cancellation,train,مش هعدي على المحل، الغي حجز {item} باسم {person}
+Shopping,Cancellation,validation,طلبت {item} مرتين، كنسل الطلب رقم {ref}
+Shopping,Cancellation,validation,رجعت في كلامي، شيل حجز {wear} مقاس {size} من فرع {area}
+Shopping,Cancellation,validation,عايز أوقف شحنة {shoe} اللي على {area} وألغيها
+Shopping,Cancellation,test,خلاص اشتريت من بره، الغيلي حجز {item} في {area}
+Shopping,Cancellation,test,طلب {wear} مقاس {size} باسم {person} مش عايزه خالص
+Shopping,Cancellation,test,ياريت تلغوا عملية الشراء رقم {ref} قبل الشحن
+Shopping,Modification,train,غيّرلي مقاس {wear} من {old_other_size} وخليه {other_size}
+Shopping,Modification,train,عايز أبدل لون {colour_item} في الطلب رقم {ref} وأخليه {color}
+Shopping,Modification,train,بدل ما أشحن {item} على {old_area} خليه يروح {area}
+Shopping,Modification,train,معلش عدّل طلب {shoe}، عايز مقاس {foot} بدل {old_foot}
+Shopping,Modification,train,خلي استلام {wear} من فرع {area} {change_date} بدل {old_change_date}
+Shopping,Modification,train,عدّل أوردر {wear} مقاس {size} وخلي اللون {color}
+Shopping,Modification,train,ممكن أبدّل {shoe} بمقاس {foot} في فرع {area}؟
+Shopping,Modification,train,طلب الشراء رقم {ref} عايز أغير عنوانه وأخليه {area}
+Shopping,Modification,train,متلغيش أوردر {item}، عدّل الكمية وخليها {units}
+Shopping,Modification,train,عاوز أغيّر فرع استلام {item} من {old_area} وأستلمه من {area}
+Shopping,Modification,train,نفس موديل {wear} بس عايز لون {other_color} بدل {old_other_color}
+Shopping,Modification,train,بدل ما أستلم {item} من الفرع ابعتوه على {area} {date}
+Shopping,Modification,validation,كنت طالب مقاس {old_foot} من {shoe}، صححه لمقاس {foot}
+Shopping,Modification,validation,ضيف {item} على طلب الشراء رقم {ref}، محتاجة {units}
+Shopping,Modification,validation,هعدل وقت توصيل {wear} في {area}، خليه {visit}
+Shopping,Modification,test,الطلب رقم {ref} فيه غلط، خلي مقاس {wear} هو {size}
+Shopping,Modification,test,ينفع نغير لون {shoe} من {old_other_color} ونخليه {other_color}؟
+Shopping,Modification,test,بدّل معاد شحن {item} لمعاد تاني، يناسبني {date} {visit}
+Accommodation,Booking,train,عايز أحجز {stay} في {city} لمدة {duration} من {date}
+Accommodation,Booking,train,ممكن حجز {stay_group} {multi} في {city}؟
+Accommodation,Booking,train,نازل {city} {date}، احجزلي {stay} باسم {men}
+Accommodation,Booking,train,محتاج {stay} في {city} لمدة {duration} وعايز أأكد الحجز
+Accommodation,Booking,train,عايزة أحجز {stay} من {future} لمدة {duration}
+Accommodation,Booking,train,لو فيه مكان اعملي حجز {stay_group} في {city} {multi}
+Accommodation,Booking,train,احجزلي {stay_f} في {city} في حدود {nightly} في الليلة
+Accommodation,Booking,train,حجز فندق باسم {person} في {city} من {date} لو سمحت
+Accommodation,Booking,train,هنقعد {duration} في {city}، ظبطلي حجز {stay_plural}
+Accommodation,Booking,train,عاوز أثبت حجز {stay} باسم {men} من {date}
+Accommodation,Booking,train,ممكن تحجزولنا {stay_group} {multi} لمدة {duration} في {city}؟
+Accommodation,Booking,train,شوفلي {stay_f} في {city} واحجزها من {date}
+Accommodation,Booking,validation,هبات في {city} {date}، محتاج أحجز {stay}
+Accommodation,Booking,validation,عايزين نحجز فندق {multi} في {city} لمدة {duration}
+Accommodation,Booking,validation,سجل حجز {stay} باسم {person} والوصول {date} {time}
+Accommodation,Booking,test,مسافرين {city} وعايزين نحجز {stay_plural} لمدة {duration} من {date}
+Accommodation,Booking,test,ياريت تأكدلي حجز {stay_group} {multi} في {city} باسم {person}
+Accommodation,Booking,test,احجزيلي إقامة في {city} من {date} والميزانية {nightly} لليلة
+Accommodation,Order,train,ممكن تبعتلي {supply} لأوضة رقم {room}؟
+Accommodation,Order,train,عايز أطلب {hotel} في أوضة {room}
+Accommodation,Order,train,ابعتوا {supply} على أوضتي رقم {room} لو سمحتوا
+Accommodation,Order,train,محتاج {hotel} {date} {visit} في الفندق
+Accommodation,Order,train,عايزة {supply} في أوضة {room} {time}
+Accommodation,Order,train,ياريت تبعتوا حد عشان {hotel} في الأوضة رقم {room}
+Accommodation,Order,train,ممكن أطلب من الفندق {supply} باسم {person}؟
+Accommodation,Order,train,لو سمحت أنا نزيل في أوضة {room}، عايز {hotel} {visit}
+Accommodation,Order,train,اطلبلي {hotel} في الفندق اللي في {city} {date}
+Accommodation,Order,train,محتاجين {supply} في الجناح رقم {room}
+Accommodation,Order,train,هاتلي {supply} لحد أوضة {room} {time}
+Accommodation,Order,train,عاوز أعمل طلب {hotel} للأوضة بتاعة {person}
+Accommodation,Order,validation,أنا في الدور اللي فوق، طلعلي {supply} على أوضة {room}
+Accommodation,Order,validation,عايزة حد من الفندق ييجي عشان {hotel} {visit}
+Accommodation,Order,validation,سجل طلب {supply} للجناح رقم {room} باسم {person}
+Accommodation,Order,test,ممكن توفروا {supply} في أوضتي قبل {time}؟
+Accommodation,Order,test,ابعتوا طلب {hotel} للاستقبال، رقم الأوضة {room}
+Accommodation,Order,test,نزلت في فندق في {city} ومحتاج {hotel} {date} {visit}
+Accommodation,Inquiry,train,الليلة في {stay} في {city} بكام؟
+Accommodation,Inquiry,train,فيه {stay_f} فاضية في {city} {date}؟
+Accommodation,Inquiry,train,عايزة أعرف لو حجز {stay} في {city} شامل الفطار
+Accommodation,Inquiry,train,إقامة {duration} في {city} {multi} هتتكلف كام؟
+Accommodation,Inquiry,train,ممكن أعرف متاح {stay} في حدود {nightly} في {city}؟
+Accommodation,Inquiry,train,ينفع ندخل الفندق في {city} {date} {time}؟
+Accommodation,Inquiry,train,لو لغيت حجز الفندق رقم {ref} هيرجعلي كام؟
+Accommodation,Inquiry,train,عندكم {stay_group} {multi} من {date} لمدة {duration}؟
+Accommodation,Inquiry,train,بتحسبوا {hotel} بكام في فندق {city}؟
+Accommodation,Inquiry,train,عاوز أسأل عن سعر {stay} في {city} لمدة {duration}
+Accommodation,Inquiry,train,لو جيت {date} {time} هلاقي {stay} في {city}؟
+Accommodation,Inquiry,train,الحجز باسم {person} في فندق {city} اتأكد؟
+Accommodation,Inquiry,validation,لو مدّيت إقامتي في فندق في {city} لمدة {duration} هدفع كام زيادة؟
+Accommodation,Inquiry,validation,في {city} عندكم {stay_f} متاحة {date} {people}؟
+Accommodation,Inquiry,validation,مصاريف تغيير حجز الفندق رقم {ref} كام؟
+Accommodation,Inquiry,test,ممكن تدوني سعر نهائي لحجز {stay} لمدة {duration} في {city}؟
+Accommodation,Inquiry,test,الفندق في {city} بيسمح باستلام الأوضة قبل {time}؟
+Accommodation,Inquiry,test,ميزانيتي {nightly} في الليلة، ألاقي {stay} في {city}؟
+Accommodation,Cancellation,train,الغي حجز {stay} في {city} {date}
+Accommodation,Cancellation,train,مش هننزل الفندق، كنسل حجز {person} في {city}
+Accommodation,Cancellation,train,عايزة ألغي حجز الإقامة رقم {ref}
+Accommodation,Cancellation,train,مش هقدر أسافر، الغيلي حجز {stay} باسم {person}
+Accommodation,Cancellation,train,ممكن تلغي حجز الفندق في {city} اللي كان لمدة {duration}؟
+Accommodation,Cancellation,train,رجّع العربون والغي حجز {stay_group} في {city} {multi}
+Accommodation,Cancellation,train,كنت طالب {hotel} لأوضة {room}، الغي الطلب
+Accommodation,Cancellation,train,كنسل حجز {stay} اللي بيبدأ {date} في {city}
+Accommodation,Cancellation,train,مبقيناش محتاجين {stay_plural} في {city}، فك الحجز
+Accommodation,Cancellation,train,بلاش إقامة {duration} في {city}، الغي الحجز كله
+Accommodation,Cancellation,train,عاوز أشيل حجز الفندق باسم {person} {date}
+Accommodation,Cancellation,train,مش هاجي {city} {date}، متثبتش حجز الفندق والغيه
+Accommodation,Cancellation,validation,الغوا طلب {supply} اللي طالع على أوضة {room}
+Accommodation,Cancellation,validation,حجز {stay} بتاع {person} في {city} مش محتاجه خلاص، الغيه
+Accommodation,Cancellation,validation,عايزة أنهي حجز الفندق رقم {ref} قبل الوصول
+Accommodation,Cancellation,test,ظروف السفر اتغيرت، ياريت تلغوا إقامتي في {city} من {date}
+Accommodation,Cancellation,test,مش هحتاج {stay} اللي باسم {person}، كنسل الحجز خالص
+Accommodation,Cancellation,test,من فضلك الغي حجز الفندق رقم {ref} في {city} من غير تعديل
+Accommodation,Modification,train,غيّر تاريخ الوصول للفندق من {old_change_date} وخليه {change_date}
+Accommodation,Modification,train,عايز أمد إقامتي في {city} لمدة {duration} كمان
+Accommodation,Modification,train,خلّي مدة حجز {stay} في {city} {other_duration} بدل {old_other_duration}
+Accommodation,Modification,train,ممكن أنقل حجز الفندق رقم {ref} وأخليه {date}؟
+Accommodation,Modification,train,عايز أغيّر الحجز في {city} من {old_other_duration} وأخليه {other_duration}
+Accommodation,Modification,train,عدّل عدد النزلاء في الحجز رقم {ref} وخليه {people}
+Accommodation,Modification,train,عايزة أغير اسم حجز الفندق رقم {ref} وأخليه باسم {person}
+Accommodation,Modification,train,عاوز أوصل {change} بدل {old_change}، عدل حجز الفندق
+Accommodation,Modification,train,خلينا في نفس الفندق بس غيّر الحجز وخليه {stay_plural} لمدة {duration}
+Accommodation,Modification,train,انقل ميعاد {hotel} لأوضة {room} وخليه {visit}
+Accommodation,Modification,train,متلغيش حجز الإقامة في {city}، خليه يبدأ {date}
+Accommodation,Modification,train,زود {duration} على حجز {stay} بتاع {person}
+Accommodation,Modification,validation,هنقعد في {city} مدة مختلفة، ظبط الحجز على {duration}
+Accommodation,Modification,validation,ياريت نبدل تاريخ دخول الفندق في حجز {person} ونخليه {date}
+Accommodation,Modification,validation,محتاج تعديل على حجز {stay_group} رقم {ref} عشان يبقى {multi}
+Accommodation,Modification,test,الإقامة اللي باسم {person} خليها في {city} بدل المكان القديم
+Accommodation,Modification,test,حجز الفندق رقم {ref} عايز أغيّر نوع الأوضة فيه وأخليها {stay}
+Accommodation,Modification,test,موعد وصولنا اتغير من {old_change} وبقى {change}، عدّل الحجز في فندق {city}
+Healthcare,Booking,train,عايز أحجز {exam} {specialty} في {clinic} {date}
+Healthcare,Booking,train,احجزيلي {exam} عند دكتور {specialty} {date} {visit}
+Healthcare,Booking,train,ممكن حجز {exam} في {clinic} باسم {person}؟
+Healthcare,Booking,train,محتاج معاد مع دكتور {specialty} في {area} {date}، احجزلي
+Healthcare,Booking,train,ثبّتلي حجز {exam} {specialty} باسم {person} في {clinic}
+Healthcare,Booking,train,عايزة أعمل حجز {exam} {specialty} {date} {visit}
+Healthcare,Booking,train,لو فيه مكان في {clinic} احجزلي عند دكتور {specialty}
+Healthcare,Booking,train,سجل اسمي عند دكتور {specialty} {date}، الاسم {person}
+Healthcare,Booking,train,احجز {exam} في {clinic} على {visit}
+Healthcare,Booking,train,عاوز أحجز لوالدي {exam} {specialty} في {area} {date}
+Healthcare,Booking,train,ممكن تحجزولي {exam} {specialty} {visit} باسم {person}؟
+Healthcare,Booking,train,اعمللي حجز في عيادة {specialty} في {area} {date}
+Healthcare,Booking,validation,ينفع أخد دور عند دكتور {specialty} في {clinic} {date}؟
+Healthcare,Booking,validation,محتاجة أحجز {exam} باسم {person} {date} عند دكتور {specialty}
+Healthcare,Booking,validation,احجزلي أول ميعاد فاضي لقسم {specialty} في {clinic}
+Healthcare,Booking,test,حط اسمي في {checkup} دكتور {specialty} في {area} {date}، أنا {person}
+Healthcare,Booking,test,عايزين نحجز {exam} في {clinic} {date} {visit}
+Healthcare,Booking,test,خدلي ميعاد في عيادة {specialty} باسم {person} في {area}
+Healthcare,Order,train,ممكن تبعتولي حد للبيت في {area} عشان {home}؟
+Healthcare,Order,train,عايز أطلب {home} في البيت {date} {visit}
+Healthcare,Order,train,محتاج {home} عندي في {area} {visit}
+Healthcare,Order,train,لو سمحت اعمل طلب {home} لوالدتي في {area} باسم {women}
+Healthcare,Order,train,ابعتوا حد من {clinic} للبيت عشان {home} {date}
+Healthcare,Order,train,اطلبلي {home} على عنواني في {area}
+Healthcare,Order,train,عايزة أطلب {home} في المنزل باسم {person} {date}
+Healthcare,Order,train,محتاجين حد ييجي البيت في {area} عشان {home} {date}
+Healthcare,Order,train,ياريت توفروا {home} عندي في البيت {visit} في {area}
+Healthcare,Order,train,ممكن أطلب {home} من {clinic} في البيت {date}؟
+Healthcare,Order,train,سجل طلب {home} لحد البيت في {area} {date} {visit}
+Healthcare,Order,train,عاوز حد يوصل لحد عندنا في {area} عشان {home} باسم {person}
+Healthcare,Order,validation,أنا في {area}، ابعتولي حد من عندكم عشان {home} {visit}
+Healthcare,Order,validation,عايز أعمل طلب منزلي باسم {person} عشان {home}
+Healthcare,Order,validation,محتاجة {home} من غير ما أنزل، ابعتوا حد على {area} {date}
+Healthcare,Order,test,من فضلك اطلب {home} للبيت من {clinic} {visit}
+Healthcare,Order,test,ينفع حد يجيلي في {area} عشان {home}؟ سجّل الطلب باسم {person}
+Healthcare,Order,test,محتاجين زيارة للبيت عشان {home} {date} في {area}
+Healthcare,Inquiry,train,بكام {exam} {specialty} في {clinic}؟
+Healthcare,Inquiry,train,فيه دكتور {specialty} في {area} {date}؟
+Healthcare,Inquiry,train,ممكن أعرف مواعيد عيادة {specialty} في {clinic}؟
+Healthcare,Inquiry,train,لو حجزت {exam} {specialty} {date} هدخل {visit}؟
+Healthcare,Inquiry,train,عندكم {home} في البيت في {area}؟
+Healthcare,Inquiry,train,سعر {exam} عند دكتور {specialty} في {area} كام؟
+Healthcare,Inquiry,train,هل حجز {exam} اللي باسم {person} في {clinic} اتأكد؟
+Healthcare,Inquiry,train,عايز أسأل على أقرب معاد فاضي عند دكتور {specialty} في {area}
+Healthcare,Inquiry,train,الدكتور موجود في {clinic} {date} {visit} ولا لأ؟
+Healthcare,Inquiry,train,فيه {exam} {specialty} في حدود {cost} في {area}؟
+Healthcare,Inquiry,train,{home} عندكم بتوصل لحد {area} بكام؟
+Healthcare,Inquiry,train,لو غيرت ميعاد الكشف رقم {ref} هادفع فرق؟
+Healthcare,Inquiry,validation,إمتى أقدر أروح عيادة {specialty} في {area} {date}؟
+Healthcare,Inquiry,validation,عايزة أعرف لو {clinic} بتوفر {home} في البيت في {area}؟
+Healthcare,Inquiry,validation,دور الكشف بتاع {person} في {clinic} جه ولا لسه؟
+Healthcare,Inquiry,test,محتاج أعرف لو فيه حجز أونلاين لقسم {specialty} في {clinic}
+Healthcare,Inquiry,test,هو تمن {clinic_visit} في {clinic} شامل التحاليل ولا لأ؟
+Healthcare,Inquiry,test,فيه أماكن متاحة عند دكتور {specialty} {date} بعد {visit}؟
+Healthcare,Cancellation,train,الغيلي حجز {exam} {specialty} في {clinic}
+Healthcare,Cancellation,train,مش هقدر أجي العيادة {date}، الغي معاد {person}
+Healthcare,Cancellation,train,عايزة ألغي دور دكتور {specialty} {date} {visit}
+Healthcare,Cancellation,train,كنسل حجز الكشف رقم {ref}
+Healthcare,Cancellation,train,ممكن تشيل اسمي من حجز {exam} في {clinic} {date}؟
+Healthcare,Cancellation,train,مش محتاج {home} في البيت خلاص، الغي طلب {area}
+Healthcare,Cancellation,train,الغي معاد {exam} بتاع {person} عند دكتور {specialty}
+Healthcare,Cancellation,train,بلاش الزيارة المنزلية في {area} {date}، كنسل طلب {home}
+Healthcare,Cancellation,train,عايز ألغي الحجز اللي باسم {person} في {clinic}
+Healthcare,Cancellation,train,مش رايح للدكتور، الغي حجز عيادة {specialty} في {area}
+Healthcare,Cancellation,train,الغوا حجز {exam} {specialty} اللي كان {date} {visit}
+Healthcare,Cancellation,train,شيل حجز {exam} في {clinic} باسم {person} خالص
+Healthcare,Cancellation,validation,معلش احذف ميعادي مع دكتور {specialty} في {clinic} {date}
+Healthcare,Cancellation,validation,كلّم العيادة تلغي دور {person} {visit}
+Healthcare,Cancellation,validation,مش هينفع حد ييجي البيت، الغي {home} بتاع {area}
+Healthcare,Cancellation,test,مش عايزة ميعاد تاني، كنسل {exam} {specialty} {date}
+Healthcare,Cancellation,test,الحجز رقم {ref} في {clinic} عايز ألغيه
+Healthcare,Cancellation,test,مش هنروح عيادة {specialty} في {area} {date}، الغوا الحجز
+Healthcare,Modification,train,غيّر ميعاد {exam} {specialty} من {old_change_date} وخليه {change_date}
+Healthcare,Modification,train,بدل {old_visit} خلي حجز الدكتور {visit}
+Healthcare,Modification,train,ممكن أنقل حجز {exam} من عيادة {old_area} لفرع {area}؟
+Healthcare,Modification,train,عايز أغيّر ميعاد دكتور {specialty} في {clinic} وأخليه {date}
+Healthcare,Modification,train,معاد الكشف رقم {ref} خليه {date} {visit}
+Healthcare,Modification,train,مش هينفع آجي {old_change_date}، انقل حجز عيادة {specialty} وخليه {change_date}
+Healthcare,Modification,train,عدّل عنوان الزيارة المنزلية بتاعة {home} وخليه في {area}
+Healthcare,Modification,train,معلش بدّل اسم الحجز في {clinic} وخليه {person}
+Healthcare,Modification,train,عايزة أظبط وقت {exam} بتاع {person} على {visit}
+Healthcare,Modification,train,انقل ميعاد دكتور {specialty} من {old_visit} وخليه {visit}
+Healthcare,Modification,train,خلي الزيارة بتاعة {home} في {area} {change_date} بدل {old_change_date}
+Healthcare,Modification,train,متلغيش الكشف، غيّر الفرع وخليه في {area} باسم {person}
+Healthcare,Modification,validation,نفس دكتور {specialty} بس عايز أبدل يوم الحجز وأجي {date}
+Healthcare,Modification,validation,عدلي وقت الزيارة المنزلية رقم {ref} وخليه {visit}
+Healthcare,Modification,validation,عاوز أنقل {exam} بتاع {person} لعيادة {area}
+Healthcare,Modification,test,حصل تغيير في معادنا، خلّي حجز {clinic} {visit} بدل {old_visit}
+Healthcare,Modification,test,الكشف رقم {ref} المفروض يبقى باسم {person}، صحح الاسم
+Healthcare,Modification,test,خلي حجز عيادة {specialty} بتاع {person} {date} من غير ما تلغيه
+Appointments,Booking,train,احجزلي {appt} في {desk} فرع {area} {workday} {office}
+Appointments,Booking,train,ممكن أخد {appt} في {desk} {workday}؟
+Appointments,Booking,train,عايز أحجز في {desk} باسم {person} في {area}
+Appointments,Booking,train,عايزة أروح {desk} {workday}، احجزلي {appt} {office}
+Appointments,Booking,train,ثبتلي حجز {desk} في {area} باسم {person}
+Appointments,Booking,train,محتاج {appt} في {desk} فرع {area} {workday}
+Appointments,Booking,train,اعمللي حجز في {desk} {workday} {office}
+Appointments,Booking,train,عاوز أحجز {appt} أونلاين في {desk} في {area}
+Appointments,Booking,train,ممكن تحجزولي في {desk} باسم {person} {office}؟
+Appointments,Booking,train,سجلني في {desk} {workday}، الاسم {person}
+Appointments,Booking,train,خدلي {appt} في {desk} في {area} على {office}
+Appointments,Booking,train,لو فيه مكان في {desk} {workday} احجزه باسمي في {area}
+Appointments,Booking,validation,عايز أثبت {appt} في {desk} {workday} باسم {person}
+Appointments,Booking,validation,هعدي على {desk} في {area}، اعملي حجز {office}
+Appointments,Booking,validation,احجزيلي أول {appt} فاضي في {desk} {workday} في {area}
+Appointments,Booking,test,حط اسمي في حجوزات {desk} {workday}، أنا {person}
+Appointments,Booking,test,محتاجة أحجز زيارة في {desk} فرع {area} {office}
+Appointments,Booking,test,ظبطلي {appt} في {desk} قبل {early} {workday}
+Appointments,Order,train,اطلبلي خدمة {doc} في {area}
+Appointments,Order,train,عايز أعمل طلب {doc} باسم {person} {workday}
+Appointments,Order,train,محتاج {doc} من المكتب اللي في {area} {office}
+Appointments,Order,train,ممكن تنفذوا طلب {doc} من فرع {area}؟
+Appointments,Order,train,عايزة أطلب {doc} في {area} {workday} {office}
+Appointments,Order,train,لو سمحت سجّل طلب {doc} ليا باسم {person}
+Appointments,Order,train,عاوزين خدمة {doc} من مكتب {area} {workday}
+Appointments,Order,train,نفذلي طلب {doc} في فرع {area} باسم {person}
+Appointments,Order,train,ممكن تطلبيلي {doc} من المكتب {workday} {office}؟
+Appointments,Order,train,محتاج {doc} لشغلي في {area}، اعملي الطلب
+Appointments,Order,train,اكتب طلب خدمة {doc} باسم {person} في فرع {area}
+Appointments,Order,train,محتاج خدمة {doc} بأسرع وقت في {area} {workday}
+Appointments,Order,validation,أنا في {area} وعايز أطلب من المكتب {doc} {office}
+Appointments,Order,validation,اعملولي {doc} من فضلكم وسجلوه باسم {person}
+Appointments,Order,validation,ممكن أقدّم طلب {doc} لفرع {area} {workday}؟
+Appointments,Order,test,ورقي جاهز، ابدأوا في طلب {doc} بتاع {person}
+Appointments,Order,test,عاوز المكتب يتولى {doc} في {area} {workday}
+Appointments,Order,test,شغّللي خدمة {doc} من الفرع في {area} {office}
+Appointments,Inquiry,train,مواعيد {desk} في {area} إيه؟
+Appointments,Inquiry,train,ينفع أحجز {appt} في {desk} {workday} {office}؟
+Appointments,Inquiry,train,ممكن أعرف رسوم {doc} في فرع {area}؟
+Appointments,Inquiry,train,فيه حجز متاح في {desk} فرع {area} {workday}؟
+Appointments,Inquiry,train,لو رحت {desk} {office} في {area} هلاقيه فاتح؟
+Appointments,Inquiry,train,خدمة {doc} بتاخد وقت قد إيه في مكتب {area}؟
+Appointments,Inquiry,train,عايزة أعرف دوري في {desk} باسم {person} الساعة كام
+Appointments,Inquiry,train,هو {desk} في {area} لازم أحجز فيه الأول؟
+Appointments,Inquiry,train,إيه الورق المطلوب لما أروح {desk} في {area}؟
+Appointments,Inquiry,train,حجز {desk} رقم {ref} لسه موجود؟
+Appointments,Inquiry,train,محتاج أسأل على آخر {appt} متاح في {desk} {workday}
+Appointments,Inquiry,train,بتعملوا {doc} في {area} {workday}؟
+Appointments,Inquiry,validation,في أي وقت أقدر أروح {desk} فرع {area} {workday}؟
+Appointments,Inquiry,validation,تكلفة خدمة {doc} في مكتب {area} كام لو مستعجل؟
+Appointments,Inquiry,validation,أقدر أغير حجز {desk} رقم {ref} من على النت؟
+Appointments,Inquiry,test,هو فيه دور فاضي في {desk} بعد {office} {workday}؟
+Appointments,Inquiry,test,عاوز أتأكد من حجز {person} في {desk} فرع {area}
+Appointments,Inquiry,test,لو جيت مكتب {area} {office} هلحق أعمل {doc}؟
+Appointments,Cancellation,train,الغي حجز {desk} بتاع {workday} {office}
+Appointments,Cancellation,train,مش هقدر أروح {desk} في {area}، الغي الحجز بتاعي
+Appointments,Cancellation,train,كنسل {appt} في {desk} باسم {person}
+Appointments,Cancellation,train,عايزة ألغي طلب {doc} في فرع {area}
+Appointments,Cancellation,train,شيل اسمي من حجوزات {desk} {workday}، اسمي {person}
+Appointments,Cancellation,train,ممكن تلغي حجز {desk} رقم {ref}؟
+Appointments,Cancellation,train,معاد {desk} في {area} {workday} مش محتاجه خلاص، الغيه
+Appointments,Cancellation,train,مش هعمل {doc} {at}، الغوا الطلب رقم {ref}
+Appointments,Cancellation,train,بلاش حجز {desk} اللي باسم {person} في {area}، كنسله
+Appointments,Cancellation,train,الغيلي {appt} في {desk} {office} عشان مش جاي
+Appointments,Cancellation,train,عاوز ألغي الدور بتاعي في {desk} فرع {area} {workday}
+Appointments,Cancellation,train,وقف طلب {doc} اللي باسم {person} والغيه خالص
+Appointments,Cancellation,validation,مش رايح {desk} {workday}، احذف الحجز اللي في {area}
+Appointments,Cancellation,validation,خلاص خلصت الورق، كنسل طلب {doc} في {area}
+Appointments,Cancellation,validation,عايز أسحب الحجز رقم {ref} في {desk}
+Appointments,Cancellation,test,عندي ظرف، ياريت تشيلوا حجز {person} من {desk} {workday}
+Appointments,Cancellation,test,مش محتاجين خدمة {doc}، الغوا طلب مكتب {area}
+Appointments,Cancellation,test,الحجز في {desk} {office} فرع {area} عايز ألغيه نهائي
+Appointments,Modification,train,غيرلي حجز {desk} من {old_week} وخليه {week}
+Appointments,Modification,train,محتاج أغير ميعاد {desk} من {old_change_office} وأخليه {change_office}
+Appointments,Modification,train,نفس الحجز في {desk} بس بدل فرع {old_area} خليه في {area}
+Appointments,Modification,train,ظبطلي {appt} في {desk} على {workday} {office} بدل المعاد القديم
+Appointments,Modification,train,ممكن أبدّل اسم حجز {desk} رقم {ref} وأخليه {person}؟
+Appointments,Modification,train,متلغيش حجز {desk}، انقله لفرع {area} {workday}
+Appointments,Modification,train,عايزة أغير وقت استلام الورق من مكتب {area} وأخليه {office}
+Appointments,Modification,train,بدّل ميعاد طلب {doc} بتاع {person} وخليه {workday}
+Appointments,Modification,train,حجز {desk} رقم {ref} عايزه يبقى {office}
+Appointments,Modification,train,اكتب حجز {desk} باسم {person} بدل الاسم القديم
+Appointments,Modification,train,عايز أغيّر مكان تنفيذ طلب {doc} من {old_area} وأخليه في {area}
+Appointments,Modification,train,مش هلحق {old_change_office}، انقل معاد {desk} وخليه {change_office}
+Appointments,Modification,validation,بدل ما أروح {desk} {old_week} هروح {week}، عدّل الحجز
+Appointments,Modification,validation,عدّل مكان الاستلام في طلب {doc} رقم {ref} وخليه {area}
+Appointments,Modification,validation,انقل حجز {person} في {desk} لمعاد تاني {workday} {office}
+Appointments,Modification,test,حجز {desk} بتاع {area} محتاج أغيّر ساعته، يناسبني {office}
+Appointments,Modification,test,ممكن ننقل {appt} في {desk} من فرع {old_area} لفرع {area}؟
+Appointments,Modification,test,هيبقى باسم {person}، عدّل بيانات طلب {doc} رقم {ref}

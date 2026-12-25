@@ -1,0 +1,59 @@
+{
+  "total": 27000,
+  "unique_sentences": 27000,
+  "augmented_train": 2700,
+  "splits": {
+    "train": 18900,
+    "validation": 4050,
+    "test": 4050
+  },
+  "intents": {
+    "Inquiry": 5400,
+    "Cancellation": 5400,
+    "Order": 5400,
+    "Booking": 5400,
+    "Modification": 5400
+  },
+  "domains": {
+    "Healthcare": 4500,
+    "Shopping": 4500,
+    "Appointments": 4500,
+    "Accommodation": 4500,
+    "Food": 4500,
+    "Transportation": 4500
+  },
+  "templates_per_split": {
+    "train": 360,
+    "validation": 90,
+    "test": 90
+  },
+  "entity_counts": {
+    "FACILITY": 4237,
+    "DATE": 8971,
+    "TIME": 6542,
+    "PRODUCT": 7393,
+    "LOCATION": 11699,
+    "SERVICE": 11752,
+    "REFERENCE": 2634,
+    "PERSON": 5442,
+    "QUANTITY": 798,
+    "PREFERENCE": 1043,
+    "SIZE": 2204,
+    "GUESTS": 1439,
+    "PRICE": 633,
+    "ORIGIN": 3595,
+    "DESTINATION": 3239,
+    "SPECIALTY": 1948,
+    "COLOR": 878,
+    "ROOM_NUMBER": 711,
+    "DURATION": 1131,
+    "PASSENGERS": 363
+  },
+  "rows_per_intent_and_domain": {
+    "train": 630,
+    "validation": 135,
+    "test": 135
+  },
+  "seed": 42,
+  "source": "Synthetic Egyptian Arabic. No production messages."
+}
